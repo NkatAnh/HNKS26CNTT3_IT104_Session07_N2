@@ -2,8 +2,8 @@
 | --- | --- |
 | Bề rộng tính đến viền | 320 px |
 | Bề rộng vùng nội dung | 273 px |
-| Lề trái, lề phải | 35 px, 35 px |
-| Chiều cao tính đến viền | (Tự mở DevTools > Computed để điền số thực tế) |
+| Lề trái, lề phải | 27 px, 27 px |
+| Chiều cao tính đến viền | 176px |
 | Bề rộng thẻ tính đến viền khi Cỡ chữ Lớn (tải lại trang) | 400 px |
 
 **1. Nếu bỏ quy tắc `box-sizing`, thẻ rộng bao nhiêu và vì sao?**
